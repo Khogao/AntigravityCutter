@@ -12,6 +12,9 @@ dist/
 # Binaries (Included for portable repo as per request)
 # bin/ -> Default allowed
 
+# Backups (Large files, do not commit)
+backup/
+
 *.log
 crash_log.txt
 debug_log.txt
