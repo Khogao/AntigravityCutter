@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+# *.spec -> Keep spec file
+# *.spec
+
+# Binaries (Included for portable repo as per request)
+# bin/ -> Default allowed
+
+*.log
+crash_log.txt
+debug_log.txt
+
+# Temp files
+*.iso
+temp_*
+*.tmp
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+venv/
+env/
+
+# Output Results (Don't commit music files!)
+*.flac
+*.nrg
+*.wav
